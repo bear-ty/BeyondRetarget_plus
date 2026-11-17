@@ -6,8 +6,6 @@
   Jinrui Wang<sup>1</sup>&emsp;
   Ziqi Liang<sup>1</sup>&emsp;
   <br>
-  Dandan Lei<sup>3</sup>&emsp;
-  Xiaoyang Zhou<sup>4</sup>&emsp;
   Xiao-xiao Long<sup>2</sup>&emsp;
   <a href="https://shenqiu.njucite.cn/" target="_blank">Qiu Shen</a><sup>1,&dagger;</sup>&emsp;
   <a href="https://cite.nju.edu.cn/People/Faculty/20190621/i5054.html" target="_blank">Xun Cao</a><sup>1</sup>
@@ -16,10 +14,6 @@
   <sup>1</sup>School of Electronic Science and Engineering, Nanjing University, Nanjing, China
   <br>
   <sup>2</sup>School of Intelligence Science and Technology, Nanjing University, Suzhou, China
-  <br>
-  <sup>3</sup>Jiangsu Mobile Information System Integration Co., Ltd., Nanjing, China
-  <br>
-  <sup>4</sup>China Mobile Zijin (Jiangsu) Innovation Research Institute Co., Ltd., Nanjing, China
 </div>
 <div align="center">
   <sup>*</sup>Equal Contribution&emsp;
@@ -400,7 +394,7 @@ If you use BeyondRetarget or BeyondRetarget Plus, please cite:
 ```bibtex
 @misc{xiong2026beyondretarget,
   title={BeyondRetarget: Learning Executable Humanoid Motions Directly from Monocular Video},
-  author={Tianyu Xiong and Yi Lu and Jinrui Wang and Ziqi Liang and Dandan Lei and Xiaoyang Zhou and Xiao-xiao Long and Qiu Shen and Xun Cao},
+  author={Tianyu Xiong and Yi Lu and Jinrui Wang and Ziqi Liang and Xiao-xiao Long and Qiu Shen and Xun Cao},
   year={2026},
   eprint={2609.29850},
   archivePrefix={arXiv},
