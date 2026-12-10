@@ -341,6 +341,26 @@ The PARE/TRAM synthetic-occlusion augmentation is optional. Obtain its
 [source and Pascal resource](#spec-and-pare-components) before enabling it
 with `DATASET.OCCLUSION=true` in training without a frozen-feature cache.
 
+### Add a new humanoid robot with a coding agent
+
+Give the agent this repository, a robot name, and a directory containing the
+URDF or MJCF and all referenced files, including visual and collision meshes.
+Preserve their relative paths. If available, include the manufacturer's
+standing pose and actuated joint order. The decoder learns from human motion
+using the TRAM data, neutral SMPL model, and VIMO checkpoint described above.
+
+Replace the robot name and asset path in the prompt below.
+
+> Add video-to-robot support for `<robot_name>` using the assets in
+> `<asset_directory>`. Use the closest existing robot as a reference. Create
+> the robot spec and a Stage 1 training config. Set the joint order, limits,
+> and neutral pose, then map the SMPL landmarks to robot links and calibrate
+> bone lengths and foot markers. Verify forward kinematics and foot geometry,
+> and use the same root axes in training and inference. Reuse the frozen VIMO
+> backbone and feature cache, building the cache if needed. Run the training
+> preflight and a smoke test. Report the results, any missing inputs, and the
+> exact commands to start full training and run video inference with its checkpoint.
+
 ## Evaluation and tests
 
 ```bash
